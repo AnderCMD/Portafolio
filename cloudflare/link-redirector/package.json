@@ -6,7 +6,7 @@
 		"deploy": "wrangler deploy"
 	},
 	"dependencies": {
-		"mysql2": "^3.24.4"
+		"mysql2": "^3.27.0"
 	},
 	"devDependencies": {
 		"wrangler": "^4.164.0"
